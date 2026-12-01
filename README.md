@@ -68,6 +68,7 @@
 - [Google Drive](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive) — Search and read Google Drive files. No longer maintained — reference implementation only.
 - [Linear](https://github.com/jerhadf/linear-mcp-server) — Manage Linear issues, projects, and cycles.
 - [Figma](https://github.com/GLips/Figma-Context-MCP) — Read Figma designs, extract components and styles.
+- [Kite](https://github.com/kitedotnew/kite-agent-plugins) — Hosted MCP for the Kite design tool: create and edit frames, text, components and auto layout in a shared design file.
 
 ## Skills & Slash Commands
 
