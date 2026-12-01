@@ -6,7 +6,7 @@
 ## 项目性质
 
 - 这是一份 awesome-list，主清单是双语双文件：`README.md`（英文）与 `README.zh-CN.md`（中文），两份内容平行、顶部互链切换。
-- 核心属性：「记录 Claude Code 学习」，每周更新一次。
+- 核心属性：「记录 Claude Code 学习」。固定周更暂时暂停，恢复时间待定。
 - 运营流程见 `OPERATIONS.md`；周中暂存见 `INBOX.md`；更新记录见 `CHANGELOG.md`。
 
 ## 收录格式（强制）

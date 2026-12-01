@@ -6,6 +6,8 @@
 
 [Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview) is Anthropic's official agentic coding CLI. This list focuses on community-built extensions, configurations, and guides that make Claude Code more powerful.
 
+> **Maintenance status:** Weekly updates are on hold. No restart date has been set.
+
 ## Contents
 
 - [Official Resources](#official-resources)

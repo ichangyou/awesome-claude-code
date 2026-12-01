@@ -6,6 +6,8 @@
 
 [Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview) 是 Anthropic 官方的 Agent 编码 CLI。本清单聚焦社区构建的扩展、配置与指南，让 Claude Code 更强大。
 
+> **维护状态：** 固定周更暂时暂停，恢复时间待定。
+
 ## 目录
 
 - [官方资源](#官方资源)
