@@ -73,6 +73,7 @@
 
 > Community-built skills (slash commands) that extend Claude Code's built-in capabilities.
 
+- [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) — MIT-licensed skill collection for Claude Code, Cursor and Codex that plans work before coding and proves the result with tests and formal checks `(Community)`
 - [Agent Skills](https://github.com/addyosmani/agent-skills) — Addy Osmani's collection of 24 production-grade engineering skills organized by software lifecycle phase (define, plan, build, verify, review, ship); works across 70+ coding agents including Claude Code. `(Community)`
 - [Anything → NotebookLM](https://github.com/joeseesun/qiaomu-anything-to-notebooklm) — Claude Code skill that pulls content from 15+ sources (WeChat articles, X threads, YouTube, podcasts, PDF/EPUB/Office files, images, audio) into Google NotebookLM and generates podcasts, slide outlines, mind maps, or quizzes. `(Chinese)` `(Community)`
 - [App Store ASO](https://github.com/TimBroddin/skills/tree/main/skills/app-store-aso) — Tim Broddin's skill for Apple App Store metadata: name, subtitle, promotional text, description, keywords, and What's New, all validated against Apple's character limits, plus screenshot caption strategy. Install: `npx skills add TimBroddin/skills --skill app-store-aso`. `(Community)`
