@@ -234,6 +234,7 @@ git checkout -b feature/my-feature
 - [ax](https://github.com/Necmttn/ax) — Local telemetry and recall graph for Claude Code sessions, tool calls, skills, and costs.
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — Comprehensive list of MCP servers across all categories.
 - [mcp.so](https://mcp.so) — MCP server registry and discovery.
+- [tmux-canopy](https://github.com/jonmosco/tmux-canopy) — Daemon-free tmux sidebar that browses sessions, windows, and panes in a searchable tree and shows which coding agents, including Claude Code, are working or waiting for input through their native hooks, with inline reply. `(Community)`
 
 ## Tutorials & Videos
 
