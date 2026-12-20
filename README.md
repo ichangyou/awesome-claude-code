@@ -68,6 +68,7 @@
 - [Google Drive](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive) — Search and read Google Drive files. No longer maintained — reference implementation only.
 - [Linear](https://github.com/jerhadf/linear-mcp-server) — Manage Linear issues, projects, and cycles.
 - [Figma](https://github.com/GLips/Figma-Context-MCP) — Read Figma designs, extract components and styles.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Skills & Slash Commands
 
